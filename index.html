@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Folio House</title>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<section id="landing">
+ <header><b class="logo">Folio House</b><button data-theme>Light / dark</button></header>
+ <h1>A private home for your work and your friends’ work</h1>
+ <p>Portfolios, projects, certificates and documents, kept together.</p>
+ <form id="login"><input name="email" type="email" placeholder="Email" required><input name="password" type="password" placeholder="Password" minlength="6" required><button class="primary">Log in</button></form>
+ <footer>Folio House · Private portfolio library</footer>
+</section>
+<div id="app" hidden>
+ <nav><b class="logo">Folio House</b>
+  <a href="#dashboard">Dashboard</a><a href="#profile">My Profile</a><a href="#friends">My Friends</a><a href="#projects">My Projects</a><a href="#files">My Files</a><a href="#certificates">Certificates</a><a href="#resume">Resume</a><a href="#settings">Settings</a><button id="logout">Log out</button>
+ </nav>
+ <main id="view"></main>
+</div>
+<dialog id="dlg"></dialog><div id="toast" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="js/config.js"></script><script src="js/app.js"></script>
+</body></html>
